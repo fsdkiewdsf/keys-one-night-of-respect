@@ -2,10 +2,14 @@
 
 import os
 
+# Polish: kept the specific grievances (cough drop, the spare's glory)
+# that make the keys sympathetic, tightened the syntax, and replaced the
+# vague payoff "respect" with "being missed, not just needed" so the
+# excuse lands as a small plea for appreciation rather than a demand.
 SENTENCE = (
-    "In our defence, after three winters in your coat pocket stuck to a "
-    "melted cough drop while the spare key got all the glory under the "
-    "mat, we locked ourselves in for one night of respect."
+    "In our defence, after three winters stuck to a cough drop in your "
+    "coat pocket while the spare got the mat and the glory, we locked "
+    "ourselves in for one night of being missed, not just needed."
 )
 
 
